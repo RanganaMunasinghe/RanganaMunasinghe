@@ -22,5 +22,5 @@ Pinned projects will appear here. Add them from your profile using **Customize y
 
 - Portfolio: [ranganamunasinghe.github.io](https://github.com/RanganaMunasinghe/ranganamunasinghe.github.io)
 - Devrious: [devrious.lk](https://devrious.lk)
-- LinkedIn: <!-- add your LinkedIn link here -->
-- Email: <!-- add your email here -->
+- LinkedIn: [linkedin.com/in/rangana](https://www.linkedin.com/in/rangana)
+- Email: [rangananimesh097@gmail.com](mailto:rangananimesh097@gmail.com)
