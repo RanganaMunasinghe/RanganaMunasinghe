@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Rangana 👋
 
-<!--
-**RanganaMunasinghe/RanganaMunasinghe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Rangana Munasinghe**, a Software Engineering student at NIBM, Sri Lanka. I work as a web designer and system designer, and I'm the Co-Founder of **Devrious (Pvt) Ltd**.
 
-Here are some ideas to get you started:
+- 🎓 Diploma in Software Engineering, NIBM
+- 🏢 Co-Founder at Devrious (Pvt) Ltd
+- 🎨 Web Designer, System Designer, Content Creator and Artist
+- 🌱 Currently building skills in Java, Spring Boot, JavaScript and REST APIs
+- 🎯 Looking for a local tech internship, then remote work opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+
+- **Languages:** Java, Kotlin, JavaScript, Python (learning)
+- **Frameworks & APIs:** Spring Boot, REST APIs, Django (learning)
+- **Databases & Backend:** MySQL, Firebase
+
+## 📌 Projects
+
+Pinned projects will appear here. Add them from your profile using **Customize your pins**.
+
+## 🔗 Let's connect
+
+- Portfolio: [ranganamunasinghe.github.io](https://github.com/RanganaMunasinghe/ranganamunasinghe.github.io)
+- Devrious: [devrious.lk](https://devrious.lk)
+- LinkedIn: <!-- add your LinkedIn link here -->
+- Email: <!-- add your email here -->
